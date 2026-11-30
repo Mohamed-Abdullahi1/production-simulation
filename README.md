@@ -6,7 +6,7 @@ The deployment and operations architecture provides Linkly's six engineering squ
 
 The platform supports HTTP applications and background workers, with automated GitOps deployments, HTTPS, observability and rollback capabilities.
 
-![Architecture Diagram](docs/assets/architecture.png)
+![Architecture Diagram](images/architecture.png)
 
 ### Core Components
 
