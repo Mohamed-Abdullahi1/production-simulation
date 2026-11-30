@@ -1,4 +1,4 @@
-# production-simulation
+# Production simulation
 
 ## Architecture
 
@@ -639,6 +639,3 @@ The following decisions require agreement before implementation:
 - Application deletion safeguards.
 - ECR image retention policies.
 
-## Project Status
-
-Architecture proposal under review. Implementation and validation will begin following agreement on the target architecture.
